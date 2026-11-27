@@ -5,3 +5,5 @@ obj/
 .tools/
 .env
 TestResults/
+
+env.yaml
